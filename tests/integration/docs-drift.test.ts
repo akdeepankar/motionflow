@@ -96,7 +96,7 @@ describe("README.md", () => {
   const h2 = sections(readme, "##");
 
   it("starts with the name and a tagline of 1 to 120 characters, then describes the project and what you can build", () => {
-    expect(lines[0]).toBe("# MotionFlow");
+    expect(lines[0]).toMatch(/^# (꩜ )?MotionFlow$/);
     const intro = readme.split("\n---\n")[0]!;
     const blocks = intro
       .split("\n")

@@ -281,6 +281,8 @@ All of them take an optional `deviceId`. Leave it out to reach every phone. The 
 
 ## ꩜ How it works
 
+![MotionFlow architecture: the desktop page's host SDK, the relay's SessionManager and the phone's controller app, connected by session.create, session.join, layout and input.event messages, all defined by @motionflow/protocol](arch.png)
+
 ```
  desktop page                relay                    phone
  ------------           -------------           ---------------
