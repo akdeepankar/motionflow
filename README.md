@@ -469,11 +469,3 @@ Not yet: `packages/react` is a placeholder, and the framework packages are not p
 - `docs/dev-tls.md`: dev certificates for iOS and Android.
 - `docs/deploy.md`: deploying the relay and the apps to Cloud Run.
 
-## ꩜ Credits
-
-- 3D models, images and the zombie walk generated with [Meshy](https://www.meshy.ai/).
-- Sound effects generated with [ElevenLabs](https://elevenlabs.io/).
-- The Haunted Survival title font is [Creepster](https://fonts.google.com/specimen/Creepster), under the SIL Open Font License.
-- 3D rendering with [three.js](https://threejs.org/) and [React Three Fiber](https://r3f.docs.pmnd.rs/).
-- Hosted on [Google Cloud Run](https://cloud.google.com/run).
-- The README's shape follows [Kiro InteractionKit](https://github.com/Harpita-P/Kiro-InteractionKit), the Kiroween 2025 grand prize winner.
