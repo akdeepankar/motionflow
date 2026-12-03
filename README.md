@@ -25,9 +25,11 @@ Want to **aim a shotgun by turning your phone**? **Decorate a 3D gift box** by d
 
 ## ꩜ What you can build
 
-| Haunted Survival | Midnight Wrap 🎁 | Demo |
-| --- | --- | --- |
-| A first-person zombie shooter. The phone is the weapon. | A 3D gift-box designer. The phone is the toolbox. | The smallest app: one page, five phone screens. |
+Two apps are built on MotionFlow.
+
+| Haunted Survival | Midnight Wrap 🎁 |
+| --- | --- |
+| A first-person zombie shooter. The phone is the weapon. | A 3D gift-box designer. The phone is the toolbox. |
 
 ### 1. Haunted Survival (a motion-controlled zombie game) 🧟
 
@@ -69,9 +71,7 @@ Design a Halloween gift package from the phone and watch it on the desktop.
 - **Camera:** a round **orbit pad**, **gyroscope rotation** and a continuous **zoom dial** move it. The phone has no sound button here, because the decorator plays no sound.
 - **No model files:** the package is built in code, with no model or texture files. Your design is saved in the browser.
 
-### 3. Demo (the smallest app)
-
-One desktop page that tries out the phone screens: a **Fire** button, a joystick, motion, a slider, and a keypad with a radar. Start here to see how little code a connection takes.
+The repo also keeps the **Demo page** (`demo/`), the first test build from Phase 1. It is a plain page with a **Fire** button and a few test screens, used to check pairing and each phone control before the apps existed. The pairing steps below use it, because it is the simplest page to try.
 
 ---
 
@@ -110,7 +110,7 @@ pnpm certs
 pnpm dev
 ```
 
-This builds the relay and starts the relay, the phone controller app, the demo page, the game and Midnight Wrap together, then prints your LAN address and one line per app. You can also run it from inside an app's folder, for example `cd apps/haunted-survival && pnpm dev`. It starts the same stack.
+This builds the relay and starts the relay, the phone controller app, the Demo test page, the game and Midnight Wrap together, then prints your LAN address and one line per app. You can also run it from inside an app's folder, for example `cd apps/haunted-survival && pnpm dev`. It starts the same stack.
 
 ### 4. Open an app and scan
 
@@ -127,7 +127,7 @@ Put your phone on the same Wi-Fi as your computer, open the address printed for 
 
 ```sh
 pnpm install   # install dependencies
-pnpm dev       # start the relay, controller app, demo page, game and Midnight Wrap
+pnpm dev       # start the relay, controller app, Demo test page, game and Midnight Wrap
 pnpm build     # build the relay bundle and the apps
 pnpm test      # run all tests
 ```
@@ -143,7 +143,7 @@ pnpm test      # run all tests
 ## ꩜ Pair a phone
 
 1. Start the dev stack with `pnpm dev`. When it is ready it prints your LAN address and the controller app URL. Put your phone on the same Wi-Fi network as your computer. For HTTPS, run `pnpm certs` first and trust the certificate on the phone (`docs/dev-tls.md`).
-2. Open the Demo page in a desktop browser. The launcher prints its URL, by default `http://<your LAN address>:5174/`. The game and Midnight Wrap work the same way on their own ports.
+2. Open the Demo page (the first test build) in a desktop browser. The launcher prints its URL, by default `http://<your LAN address>:5174/`. The game and Midnight Wrap work the same way on their own ports.
 3. Scan the QR code on the Demo page with the phone camera and open the link.
 4. Press the "Fire" button on the phone.
 5. On the Demo page the phone appears in the device list, and the fire counter goes up by one with a short flash for every press.
@@ -323,7 +323,7 @@ packages/
 services/
   relay/           the WebSocket relay (pure core, a thin ws adapter, and its Dockerfile)
 controller/        the web app the phone opens
-demo/              the demo page
+demo/              the Demo page, the first test build
 apps/
   haunted-survival/ the zombie game
   midnight-wrap/   Midnight Wrap
@@ -418,7 +418,7 @@ The dev launcher and the relay read these environment variables. Empty values us
 |------|---------|
 | 8787 | Relay (HTTP health check and WebSocket) |
 | 5173 | Controller app (the page the phone opens) |
-| 5174 | Demo page |
+| 5174 | Demo page (test build) |
 | 5175 | Haunted Survival game |
 | 5176 | Midnight Wrap |
 
@@ -453,11 +453,11 @@ pnpm lint
 
 ## ꩜ Roadmap
 
-- Phase 1, Core and Session Pairing: done. The monorepo, protocol, relay, QR pairing, host SDK and the demo.
+- Phase 1, Core and Session Pairing: done. The monorepo, protocol, relay, QR pairing, host SDK and the Demo test page.
 - Phase 2, Controller Renderer and Input Engine: done. Layouts, the controls above and input handling with a send-rate cap.
 - Phase 3, Motion Sensors and Adaptive Modes: done. Gyroscope and tilt, iOS permission, `registerMode` and `setMode`.
 - Phase 4, Bidirectional Feedback: done. Haptics, visual flashes, tones and radar points from the page to the phone.
-- Phase 5, Haunted Survival demo: done, and Midnight Wrap was added alongside it.
+- Phase 5, Haunted Survival app: done, and Midnight Wrap was added alongside it.
 - Phase 6, Testing and Developer Experience: partly done. Unit, property and integration tests exist, and the apps deploy to Cloud Run with one script. Continuous integration, a docs site and app generators do not.
 
 Not yet: `packages/react` is a placeholder, and the framework packages are not published to npm.
