@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Boundary Lint on Save",
+      "trigger": "PostFileSave",
+      "description": "Runs the import-boundary and theme-term lint when source in packages, services, apps, controller or demo is saved.",
+      "matcher": "^.*/(packages|services|apps|controller|demo)/.*\\.(ts|tsx|mjs)$",
+      "action": {
+        "type": "command",
+        "command": "cd \"$(git rev-parse --show-toplevel 2>/dev/null || echo /Users/akdeepankar/Projects/motionflow)\" && pnpm -s lint 1>&2",
+        "timeout": 30
+      }
+    }
+  ]
+}

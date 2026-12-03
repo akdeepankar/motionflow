@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Lockfile Consistency",
+      "trigger": "PostFileSave",
+      "description": "Verifies dependency manifests match the pnpm lockfile.",
+      "matcher": "^(package\\.json|pnpm-workspace\\.yaml|pnpm-lock\\.yaml|(?:packages|services|apps)/[^/]+/package\\.json|(?:controller|demo)/package\\.json)$",
+      "action": {
+        "type": "command",
+        "command": "pnpm -s install --lockfile-only --offline --ignore-scripts --frozen-lockfile 1>&2",
+        "timeout": 60
+      }
+    }
+  ]
+}

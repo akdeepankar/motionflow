@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Relay Test on Save",
+      "trigger": "PostFileSave",
+      "description": "Runs the relay core unit test after relay source changes.",
+      "matcher": "^services/relay/src/.*\\.ts$",
+      "action": {
+        "type": "command",
+        "command": "pnpm -s exec vitest run services/relay/src/core/session-manager.test.ts 1>&2",
+        "timeout": 60
+      }
+    }
+  ]
+}

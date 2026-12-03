@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>MotionFlow Demo</title>
+    <style>
+      body { font-family: system-ui, sans-serif; margin: 0; padding: 24px; background: #111; color: #eee; transition: background 0.05s; }
+      body.flash { background: #b71c1c; }
+      #qr { width: 280px; height: 280px; background: #fff; }
+      #qr svg { width: 100%; height: 100%; }
+      #url { word-break: break-all; font-family: monospace; font-size: 12px; max-width: 560px; }
+      #error { background: #4e1010; border: 1px solid #e53935; padding: 12px; max-width: 560px; }
+      [hidden] { display: none !important; }
+      button { min-height: 36px; padding: 0 16px; }
+      #mode-selector button { margin-right: 8px; }
+      #mode-selector button[aria-pressed="true"] { background: #1565c0; color: #fff; }
+      #mode-error { background: #4e1010; border: 1px solid #e53935; padding: 8px 12px; max-width: 560px; }
+      #values { font-family: monospace; font-size: 13px; }
+    </style>
+  </head>
+  <body>
+    <h1>MotionFlow</h1>
+    <div id="error" role="alert" hidden>
+      <p id="error-text"></p>
+      <button id="retry" type="button" hidden>Retry</button>
+    </div>
+    <div id="pairing" hidden>
+      <div id="qr"></div>
+      <p id="url"></p>
+      <p>Expires in <span id="countdown">0</span> s</p>
+    </div>
+    <h2>Fire count: <span id="count">0</span></h2>
+    <h3>Mode: <span id="active-mode">none</span></h3>
+    <div id="mode-selector" role="group" aria-label="Select mode"></div>
+    <p id="mode-error" role="alert" hidden></p>
+    <h3>Latest values</h3>
+    <ul id="values"></ul>
+    <h3>Connected devices</h3>
+    <ul id="devices"></ul>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Documentation Drift Check",
+      "trigger": "PostFileSave",
+      "description": "Checks documentation and public API examples for drift.",
+      "matcher": "^(README\\.md|docs/.*\\.md|packages/core/src/(index|controller|qr|types)\\.ts)$",
+      "action": {
+        "type": "command",
+        "command": "pnpm -s exec vitest run tests/integration/docs-drift.test.ts 1>&2",
+        "timeout": 60
+      }
+    }
+  ]
+}

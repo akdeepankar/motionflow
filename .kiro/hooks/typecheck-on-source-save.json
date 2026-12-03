@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Typecheck on Source Save",
+      "trigger": "PostFileSave",
+      "description": "Runs the repository typecheck after TypeScript source changes.",
+      "matcher": "^(packages|services|apps|controller|demo)/.*\\.(ts|tsx|mts|cts)$",
+      "action": {
+        "type": "command",
+        "command": "pnpm -s typecheck 1>&2",
+        "timeout": 90
+      }
+    }
+  ]
+}

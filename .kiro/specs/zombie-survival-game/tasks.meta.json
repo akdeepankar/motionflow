@@ -1,0 +1,812 @@
+{
+  "pbtResults": {
+    "3.5 Write property test for haptic priority": {
+      "status": "passed",
+      "lastRunTimestamp": 1794828848024
+    },
+    "1.5 Write property test for look bounds": {
+      "status": "passed",
+      "lastRunTimestamp": 1794829071216
+    },
+    "1.4 Write property test for spawn placement": {
+      "status": "passed",
+      "lastRunTimestamp": 1794829083108
+    },
+    "1.7 Write property test for the ammo invariant": {
+      "status": "passed",
+      "lastRunTimestamp": 1794829113625
+    },
+    "1.10 Write property test for wave progression": {
+      "status": "passed",
+      "lastRunTimestamp": 1794829265210
+    },
+    "1.11 Write property test for determinism": {
+      "status": "passed",
+      "lastRunTimestamp": 1794829274427
+    },
+    "1.12 Write property test for paused invariance": {
+      "status": "passed",
+      "lastRunTimestamp": 1794829276568
+    },
+    "1.9 Write property test for scoring monotonicity": {
+      "status": "passed",
+      "lastRunTimestamp": 1794829284277
+    },
+    "1.8 Write property test for the damage invariant": {
+      "status": "passed",
+      "lastRunTimestamp": 1794829370856
+    }
+  },
+  "executionHistory": {
+    "1.1 Move the seeded random generator into `game/rng.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378312
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828463719
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828552294
+      }
+    ],
+    "1.2 Add pause, recenter and difficulty helpers to `game/logic.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378405
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828561197
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828765019
+      }
+    ],
+    "1.3 Update `step` in `game/logic.ts` for spawning, attacks, movement and removal": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378426
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828923686
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829016910
+      }
+    ],
+    "1.4 Write property test for spawn placement": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378453
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829024404
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829196162
+      }
+    ],
+    "1.5 Write property test for look bounds": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378480
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829024754
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829196478
+      }
+    ],
+    "1.6 Write property test for hit detection": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378507
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829025558
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829196517
+      }
+    ],
+    "1.7 Write property test for the ammo invariant": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378528
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829026086
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829197111
+      }
+    ],
+    "1.8 Write property test for the damage invariant": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378553
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829205493
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829388082
+      }
+    ],
+    "1.9 Write property test for scoring monotonicity": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378575
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829205910
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829388869
+      }
+    ],
+    "1.10 Write property test for wave progression": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378602
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829205937
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829389669
+      }
+    ],
+    "1.11 Write property test for determinism": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378624
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829206609
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829390863
+      }
+    ],
+    "1.12 Write property test for paused invariance": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378647
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829207461
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829391478
+      }
+    ],
+    "1.13 Extend `game/logic.test.ts` with example tests": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378671
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829398221
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829492246
+      }
+    ],
+    "2.1 Extend the Settings schema and helpers": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378696
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828463766
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828552886
+      }
+    ],
+    "2.2 Write property test for the settings round trip": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378721
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828561441
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828765368
+      }
+    ],
+    "2.3 Write unit tests in `settings.test.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378748
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828780929
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828867634
+      }
+    ],
+    "3.1 Create `radar.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378772
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828561245
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828765927
+      }
+    ],
+    "3.2 Write property test for radar mapping": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378795
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828924353
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829016192
+      }
+    ],
+    "3.3 Write property test for radar rate": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378819
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828924908
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829014837
+      }
+    ],
+    "3.4 Create `feedback.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378842
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828464677
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828553223
+      }
+    ],
+    "3.5 Write property test for haptic priority": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378870
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828562022
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828867278
+      }
+    ],
+    "3.6 Write unit tests in `feedback.test.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378892
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828780966
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828867320
+      }
+    ],
+    "4.1 Rewrite `layouts.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378914
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828465047
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828552334
+      }
+    ],
+    "4.2 Write unit tests in `layouts.test.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378938
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828781179
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828917909
+      }
+    ],
+    "4.3 Rewrite `phone.ts` as the Phone_Link": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378960
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828561279
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828764971
+      }
+    ],
+    "4.4 Write unit tests in `phone.test.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828378988
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828925512
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829015394
+      }
+    ],
+    "5. Checkpoint - Rules, settings, helpers, layouts and link": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379014
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830898631
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830944062
+      }
+    ],
+    "6.1 Rework the session core: dependencies, update loop, pause, run start and run end": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379037
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829024359
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829197912
+      }
+    ],
+    "6.2 Add look, stick, recenter and fallback handling to `session.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379069
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829505672
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830205791
+      }
+    ],
+    "6.3 Add feedback flushing, desktop effects, settings and snapshot to `session.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379093
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830217423
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830338197
+      }
+    ],
+    "6.4 Write unit tests in `session.test.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379118
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830344740
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830519085
+      }
+    ],
+    "7. Checkpoint - Session logic": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379140
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830950571
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794831043490
+      }
+    ],
+    "8.1 Rework `Ui.tsx`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379163
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830345552
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830518836
+      }
+    ],
+    "8.2 Update `App.tsx` input handling and overlay selection": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379191
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830527975
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830787302
+      }
+    ],
+    "8.3 Create `apps/haunted-survival/src/styles.css`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379213
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830528753
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830786282
+      }
+    ],
+    "8.4 Update `Scene.tsx` and `main.tsx`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379240
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830346220
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830518641
+      }
+    ],
+    "8.5 Write tests in `Ui.test.tsx` using `renderToStaticMarkup`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379263
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830529343
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830786756
+      }
+    ],
+    "9.1 Apply the zombie theme to remaining player-facing text": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379295
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830530120
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830786006
+      }
+    ],
+    "9.2 Verify framework boundaries and fix violations": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379345
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830793897
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830887946
+      }
+    ],
+    "10.1 Write `tests/integration/zombie-layouts.test.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379370
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830794575
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830889166
+      }
+    ],
+    "10.2 Write `tests/integration/zombie-phone-inputs.test.ts`": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379391
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830795135
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830890919
+      }
+    ],
+    "11. Final checkpoint - Full suite": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828379412
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794831054290
+      },
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794831393179
+      }
+    ],
+    "2. Settings (`apps/haunted-survival/src/settings.ts`)": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794828867654
+      }
+    ],
+    "4. Phone layouts and phone link": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829015458
+      }
+    ],
+    "3. Radar and feedback helpers": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829016217
+      }
+    ],
+    "1. Pure game rules (`apps/haunted-survival/src/game/`)": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794829492278
+      }
+    ],
+    "6. Session logic (`apps/haunted-survival/src/session.ts`)": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830519110
+      }
+    ],
+    "8. HUD, UI and stylesheet": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830787328
+      }
+    ],
+    "9. Theme rename and boundary checks": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830887974
+      }
+    ],
+    "10. Integration tests": [
+      {
+        "executionId": "35298b42-8a13-4473-8bbe-9601c3237850",
+        "chatSessionId": "sess_101b7942-0d27-4dc7-9f94-6d2f8547ede6",
+        "timestamp": 1794830890943
+      }
+    ]
+  }
+}

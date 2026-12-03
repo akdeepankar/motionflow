@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Relay Core Purity Check",
+      "trigger": "PostFileSave",
+      "description": "Flags node: imports, direct clock/random/timer use, and console logging in services/relay/src/core.",
+      "matcher": "services/relay/src/core/(?!.*\\.test\\.ts$).*\\.ts$",
+      "action": {
+        "type": "command",
+        "command": "cd /Users/akdeepankar/Projects/motionflow/services/relay/src/core && if grep -nE \"from ['\\\"]node:|Date\\.now|new Date\\(|Math\\.random|setTimeout|setInterval|console\\.|process\\.\" $(ls *.ts | grep -v '\\.test\\.ts$'); then echo 'Relay core must stay pure: no node: imports, Date.now, Math.random, timers or console. Inject the clock and random source and return log effects.' 1>&2; exit 2; fi; exit 0",
+        "timeout": 15
+      }
+    }
+  ]
+}

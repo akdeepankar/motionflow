@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <title>MotionFlow Controller</title>
+    <style>
+      html, body { margin: 0; height: 100%; font-family: system-ui, sans-serif; background: #0b0c10; color: #eceef2; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
+      #root { min-height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: flex-start; gap: 12px; padding: 0 12px calc(12px + env(safe-area-inset-bottom)); box-sizing: border-box; }
+      /* Below the 48 px top bar. vh first for browsers without dvh (Chrome before 108). */
+      .mf-stage { height: calc(100vh - 72px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); height: calc(100dvh - 72px - env(safe-area-inset-top) - env(safe-area-inset-bottom)); }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

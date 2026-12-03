@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Pairing URL Security Check",
+      "trigger": "PostFileSave",
+      "description": "Reviews pairing-token handling after pairing implementation changes.",
+      "matcher": "^(controller/src/pairing\\.ts|packages/protocol/src/(schemas|codec|routes|index)\\.ts|packages/core/src/(motion|types|validate)\\.ts)$",
+      "action": {
+        "type": "agent",
+        "prompt": "A pairing-related file changed. Inspect the current change and preserve pairing security: parse URL input as untrusted, keep Pairing_Token exclusively in the URL fragment, remove it with history.replaceState after the controller reads it, and never write credentials, tokens, or reconnect secrets to URLs or logs. Add or update focused tests when the behavior changes. Report only an actual issue or change."
+      }
+    }
+  ]
+}

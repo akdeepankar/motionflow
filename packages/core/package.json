@@ -1,0 +1,19 @@
+{
+  "name": "@motionflow/core",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./controller": "./src/controller.ts",
+    "./qr": "./src/qr.ts"
+  },
+  "types": "./src/index.ts",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@motionflow/protocol": "workspace:*",
+    "qrcode": "1.5.4"
+  }
+}

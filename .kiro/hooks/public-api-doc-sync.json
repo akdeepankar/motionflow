@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Public API Doc Sync",
+      "trigger": "PostFileSave",
+      "description": "After public entry points of core change, checks README and docs examples still match.",
+      "matcher": "packages/core/src/(index|controller|qr|types)\\.ts$",
+      "action": {
+        "type": "agent",
+        "prompt": "A public entry point of @motionflow/core was just saved. Compare its exported symbols against README.md, docs/ and the usage in demo and controller. Update any README or docs examples that no longer match the API. Check that every exported symbol is documented with TSDoc, and that no deep-import path was added to the package exports map. Also check packages/core/src/motion.typecheck.ts still reflects the public types. Run `pnpm typecheck`. Report only what you changed or found; if nothing is stale, say so in one line."
+      }
+    }
+  ]
+}

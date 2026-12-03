@@ -1,0 +1,19 @@
+{
+  "name": "@motionflow/app-controller",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {},
+  "scripts": {
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@motionflow/controller-ui": "workspace:*",
+    "@motionflow/core": "workspace:*",
+    "@motionflow/protocol": "workspace:*",
+    "@motionflow/sensors": "workspace:*",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "zod": "3.23.8"
+  }
+}

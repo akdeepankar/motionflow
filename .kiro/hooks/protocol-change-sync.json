@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Protocol Change Sync",
+      "trigger": "PostFileSave",
+      "description": "After protocol schema or route edits, updates docs, property tests and relay handling.",
+      "matcher": "packages/protocol/src/(schemas|routes|codec)\\.ts$",
+      "action": {
+        "type": "agent",
+        "prompt": "A protocol file in packages/protocol/src was just saved. Inspect what changed in schemas.ts, routes.ts or codec.ts. Then: (1) if message types, fields, limits or error codes changed, update docs/protocol.md to match; (2) add or adjust fast-check property tests under tests/properties for any new or changed schema (encode/decode round trip, size limits, rejection of malformed input); (3) check services/relay/src/core/session-manager.ts and packages/core/src for places that must handle the change, and confirm input.event names are still forwarded without interpretation; (4) confirm no secret can reach a log event or URL. Run `pnpm typecheck` and `pnpm test`, and fix failures caused by the change. Report only what you changed or found. If nothing relevant changed, say so in one line."
+      }
+    }
+  ]
+}

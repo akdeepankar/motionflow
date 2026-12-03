@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Relay Environment Validation",
+      "trigger": "PostFileSave",
+      "description": "Reviews relay environment configuration changes for validation and secret safety.",
+      "matcher": "^services/relay/src/(config|main|relay)\\.ts$",
+      "action": {
+        "type": "agent",
+        "prompt": "A relay environment or startup file changed. Treat environment values as untrusted: parse and validate them before use, preserve documented defaults and named validation errors, and never log secrets. Update focused tests for configuration behavior when needed. Report only an actual issue or change."
+      }
+    }
+  ]
+}

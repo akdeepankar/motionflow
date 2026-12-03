@@ -1,0 +1,6 @@
+# Files `gcloud run deploy --source services/relay` uploads: the Dockerfile and the built bundle.
+# dist/ is listed in the repo's .gitignore, so this file replaces that default.
+node_modules/
+src/
+tsconfig.json
+*.test.ts

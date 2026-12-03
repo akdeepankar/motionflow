@@ -1,0 +1,15 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Protocol Change Guard",
+      "trigger": "PostFileSave",
+      "description": "Checks compatibility requirements after protocol edits.",
+      "matcher": "^packages/protocol/src/.*\\.ts$",
+      "action": {
+        "type": "agent",
+        "prompt": "A MotionFlow protocol file changed. Keep schemas, codec, routes, property tests, relay handling and docs consistent. Validate untrusted data with Zod, preserve forward-by-name input.event behavior, and do not put tokens or credentials into logs or URLs. Report only an actual issue or change."
+      }
+    }
+  ]
+}
