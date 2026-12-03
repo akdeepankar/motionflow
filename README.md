@@ -1,11 +1,10 @@
-# MotionFlow
-One Device. Infinite Interactions.
+# ꩜ MotionFlow
 
 MotionFlow is an open-source framework that turns a smartphone into a wireless controller for a desktop or browser application. A desktop page shows a QR code, the phone scans it and joins a session through a small WebSocket relay, and the page receives what the user does on the phone: taps, joystick drags, sliders, typed text, and the phone's own tilt and turn.
 
 The page decides what the phone looks like. It sends a **layout** (buttons, joysticks, sliders, dials, keypads, a drag-and-drop board, a text field, a radar and more), the phone draws it, and the page can swap it for another at any time. The page can also buzz the phone, flash its screen, play a tone and draw radar dots on it. Nothing is installed on the phone: it opens a web page.
 
-Want to **aim a shotgun by turning your phone**? **Decorate a 3D gift box** by dragging stickers onto it from your phone? **Control a slide deck from the couch**? Build the page, send a layout, listen for named events.
+
 
 **Contents:** [Why MotionFlow](#-why-motionflow) · [What you can build](#-what-you-can-build) · [Try it live](#-try-it-live) · [Get started](#-get-started) · [Pair a phone](#-pair-a-phone) · [Build your own app](#-build-your-own-app) · [Reference](#-reference) · [How it works](#-how-it-works) · [Deploy](#-deploy) · [Built with Kiro](#-built-with-kiro) · [Configuration](#-configuration) · [Testing](#-testing) · [Troubleshooting](#-troubleshooting) · [Roadmap](#-roadmap) · [Credits](#-credits)
 
